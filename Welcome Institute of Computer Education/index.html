@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Institute of Computer Education & Krishna Documents | Rajpura</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e3a8a',
+                            900: '#0f172a',
+                            950: '#090e1a',
+                        },
+                        emerald: {
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Print Styles for Fee Receipt */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-receipt-area, #printable-receipt-area * {
+                visibility: visible;
+            }
+            #printable-receipt-area {
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 100%;
+                margin: 0;
+                padding: 20px;
+                box-shadow: none !important;
+                border: 2px solid #0f172a !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+
+        /* Subtle Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-emerald-400"></i>
+                    1st Floor, Gagan Chowk, Rajpura Bye Pass, Rajpura
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-emerald-400"></i>
+                    Winter: 9:30 AM – 5:30 PM &bull; Summer: 9:00 AM – 6:00 PM
+                </span>
+            </div>
+            <div class="flex items-center gap-4 font-medium">
+                <a href="tel:9888720287" class="hover:text-emerald-400 transition flex items-center gap-1">
+                    <i class="fa-solid fa-phone text-emerald-400"></i> 9888720287
+                </a>
+                <a href="tel:7009301519" class="hover:text-emerald-400 transition flex items-center gap-1">
+                    <i class="fa-solid fa-phone text-emerald-400"></i> 7009301519
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-navy-900 to-navy-800 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform shrink-0">
+                        <i class="fa-solid fa-laptop-code text-xl text-emerald-400"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-sm sm:text-base lg:text-lg text-navy-900 block leading-tight">
+                            Welcome Institute of Computer Education
+                        </span>
+                        <span class="text-xs font-semibold text-emerald-600 tracking-wide uppercase block">
+                            &amp; Krishna Documents
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#home" class="hover:text-emerald-600 transition">Home</a>
+                    <a href="#courses" class="hover:text-emerald-600 transition">Computer Courses</a>
+                    <a href="#documents" class="hover:text-emerald-600 transition">Krishna Documents</a>
+                    <a href="#portal-tools" class="hover:text-emerald-600 transition flex items-center gap-1.5 text-navy-900 bg-slate-100 px-3 py-1.5 rounded-lg">
+                        <i class="fa-solid fa-calculator text-emerald-600"></i> Portal &amp; Tools
+                    </a>
+                    <a href="#gallery" class="hover:text-emerald-600 transition">Campus</a>
+                    <a href="#contact" class="hover:text-emerald-600 transition">Contact</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/919888720287?text=Hello%20Welcome%20Institute%20of%20Computer%20Education%20%26%20Krishna%20Documents,%20I%20would%20like%20to%20inquire%20about%20courses/services." target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Us
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Home</a>
+            <a href="#courses" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Computer Courses</a>
+            <a href="#documents" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Krishna Documents</a>
+            <a href="#portal-tools" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-semibold text-emerald-700 bg-emerald-50">Interactive Portal &amp; Tools</a>
+            <a href="#gallery" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Campus Gallery</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Contact &amp; Location</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="tel:9888720287" class="w-full text-center bg-navy-900 text-white font-semibold py-2.5 rounded-xl">
+                    <i class="fa-solid fa-phone mr-2"></i> Call 9888720287
+                </a>
+                <a href="https://wa.me/919888720287?text=Hello%20Welcome%20Institute%20of%20Computer%20Education%20%26%20Krishna%20Documents,%20I%20have%20an%20inquiry." target="_blank" rel="noopener noreferrer" class="w-full text-center bg-emerald-600 text-white font-semibold py-2.5 rounded-xl">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-emerald-500 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-blue-500 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Location Badge -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-emerald-300 text-xs sm:text-sm font-medium backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        1st Floor, Gagan Chowk, Rajpura Bye Pass, Rajpura, Punjab
+                    </div>
+
+                    <h1 class="font-heading text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold leading-tight tracking-tight">
+                        Empowering Careers with <span class="text-emerald-400">Digital Skills</span> &amp; <span class="text-teal-300">Fast Documentation</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Welcome to <strong class="text-white">Welcome Institute of Computer Education</strong> &amp; <strong class="text-white">Krishna Documents</strong> — Rajpura's trusted hub for job-oriented computer training, government typing exams, and reliable citizen documentation services under one roof.
+                    </p>
+
+                    <!-- Quick Action Buttons -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="https://wa.me/919888720287?text=Hello%20Welcome%20Institute%20of%20Computer%20Education%20%26%20Krishna%20Documents,%20I%20would%20like%20to%20know%20more%20about%20admissions%20and%20services." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-navy-950 font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-emerald-500/25 transition transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            WhatsApp Inquiry (9888720287)
+                        </a>
+                        <a href="tel:9888720287"
+                           class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-5 py-3.5 rounded-xl transition">
+                            <i class="fa-solid fa-phone-volume text-emerald-400"></i>
+                            Call: 9888720287
+                        </a>
+                        <a href="tel:7009301519"
+                           class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-5 py-3.5 rounded-xl transition">
+                            <i class="fa-solid fa-mobile-screen text-emerald-400"></i>
+                            7009301519
+                        </a>
+                    </div>
+
+                    <!-- Operating Hours Pill Strip -->
+                    <div class="pt-4 flex flex-wrap gap-3 text-xs sm:text-sm">
+                        <div class="bg-navy-950/60 border border-slate-700/80 px-4 py-2.5 rounded-xl flex items-center gap-2.5">
+                            <i class="fa-solid fa-snowflake text-sky-400"></i>
+                            <span><strong class="text-slate-200">Winter Hours:</strong> 9:30 AM – 5:30 PM</span>
+                        </div>
+                        <div class="bg-navy-950/60 border border-slate-700/80 px-4 py-2.5 rounded-xl flex items-center gap-2.5">
+                            <i class="fa-solid fa-sun text-amber-400"></i>
+                            <span><strong class="text-slate-200">Summer Hours:</strong> 9:00 AM – 6:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Highlight Cards -->
+                <div class="lg:col-span-5 space-y-4">
+                    <!-- Card 1: Education Wing -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 p-6 rounded-2xl shadow-xl hover:bg-white/[0.13] transition">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-emerald-400 shrink-0">
+                                <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Education Wing</span>
+                                <h2 class="font-heading text-xl font-bold text-white mt-0.5">Welcome Institute of Computer Education</h2>
+                                <p class="text-slate-300 text-sm mt-1.5">Practical computer courses starting at <span class="text-white font-bold">₹1,200/month</span>, Tally Prime, Canva, Digital Marketing &amp; Govt. Typing Prep.</p>
+                                <a href="#courses" class="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 text-sm font-semibold mt-3">
+                                    Explore Courses <i class="fa-solid fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Documentation Wing -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 p-6 rounded-2xl shadow-xl hover:bg-white/[0.13] transition">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-teal-500/20 border border-teal-400/30 flex items-center justify-center text-teal-300 shrink-0">
+                                <i class="fa-solid fa-file-shield text-2xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-teal-300">Citizen Services Wing</span>
+                                <h2 class="font-heading text-xl font-bold text-white mt-0.5">Krishna Documents</h2>
+                                <p class="text-slate-300 text-sm mt-1.5">Punjab Residence, Income, EWS, SC/BC/OBC &amp; Marriage Certificates, Life Certificate (Jeevan Pramaan), All Pensions, PAN/Voter/Aadhaar, All-Type Insurance (Life, Health, Two-Wheeler, Car, Truck, Bus) &amp; Photo Studio.</p>
+                                <a href="#documents" class="inline-flex items-center gap-1.5 text-teal-300 hover:text-teal-200 text-sm font-semibold mt-3">
+                                    View All Services <i class="fa-solid fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. COMPUTER COURSES SECTION -->
+    <section id="courses" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-3">
+                    Welcome Institute of Computer Education
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                    Career-Focused Computer &amp; Typing Courses
+                </h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    100% practical lab training with experienced faculty, flexible morning/evening batches, and recognized certification for private &amp; government jobs.
+                </p>
+            </div>
+
+            <!-- Institutional Affiliations & Certifications Banner -->
+            <div class="bg-gradient-to-r from-navy-900 to-navy-800 rounded-2xl p-6 sm:p-8 text-white mb-12 shadow-lg flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-400 shrink-0">
+                        <i class="fa-solid fa-award text-3xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading text-lg sm:text-xl font-bold">Recognized Certifications &amp; Institutional Affiliations</h3>
+                        <p class="text-slate-300 text-sm mt-1">
+                            ISO-Certified Training Standards &bull; Verifiable Course Completion Certificates &bull; Valid for Punjab Govt. Clerical Exams (PSSSB) &amp; Private Sector Placements.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-xs font-semibold border border-white/15">ISO Certified</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-xs font-semibold border border-white/15">Job-Oriented</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-semibold border border-emerald-500/30">PSSSB Typing Prep</span>
+                </div>
+            </div>
+
+            <!-- Courses Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Course 1: Computer Basic -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-desktop"></i>
+                            </div>
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full">
+                                ₹1,200 / month
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">Computer Basic</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Complete foundation in MS Windows, MS Word, MS Excel, MS PowerPoint, Internet operations, Email management, and digital literacy.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 3 / 6 Months</span>
+                        <button onclick="selectCourseInCalculator('Computer Basic')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 2: DTP -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <span class="bg-blue-100 text-navy-900 text-xs font-bold px-3 py-1 rounded-full">
+                                Print &amp; Layout
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">DTP (Desktop Publishing)</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Master CorelDRAW, Adobe Photoshop, and PageMaker for wedding cards, flex banners, brochures, books, and Punjabi/Hindi/English typesetting.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 3 – 6 Months</span>
+                        <button onclick="selectCourseInCalculator('DTP (Desktop Publishing)')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 3: Tally Prime with GST -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-file-invoice-dollar"></i>
+                            </div>
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full">
+                                Accounting Pro
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">Tally Prime with GST</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Practical business accounting, inventory management, e-Way bills, GST return filing (GSTR-1, 2B, 3B), payroll, and balance sheet preparation.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 3 Months</span>
+                        <button onclick="selectCourseInCalculator('Tally Prime with GST')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 4: Canva Graphic Design -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-palette"></i>
+                            </div>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1 rounded-full">
+                                Creative Design
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">Canva Graphic Design</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Design modern social media posts, Instagram reels covers, YouTube thumbnails, business logos, presentations, and brand kits effortlessly.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 1 – 2 Months</span>
+                        <button onclick="selectCourseInCalculator('Canva Graphic Design')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 5: Digital Marketing -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-bullhorn"></i>
+                            </div>
+                            <span class="bg-rose-100 text-rose-800 text-xs font-bold px-3 py-1 rounded-full">
+                                High Demand
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">Digital Marketing</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Learn SEO, Google Business Profile optimization, Meta (Facebook/Instagram) Ads, Google Ads, WhatsApp marketing, and lead generation.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 3 Months</span>
+                        <button onclick="selectCourseInCalculator('Digital Marketing')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 6: Typing & Punjabi Stenography -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-keyboard"></i>
+                            </div>
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">
+                                Govt. Exam Prep
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">Typing &amp; Punjabi Stenography</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            High-speed touch typing in <strong>English, Hindi, and Punjabi (Raavi &amp; Asees fonts)</strong> plus Punjabi Shorthand/Stenography for PSSSB &amp; Court exams.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> Monthly / Exam Batch</span>
+                        <button onclick="selectCourseInCalculator('Typing & Punjabi Stenography')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 7: DCA / Advanced MS Office (Centered on Desktop for Balanced 7-Card Grid) -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-xl hover:border-emerald-400 transition flex flex-col justify-between group lg:col-start-2">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-laptop-file"></i>
+                            </div>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full">
+                                1-Year Diploma
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-navy-900">DCA / Advanced MS Office</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Diploma in Computer Applications covering Advanced Excel formulas, Pivot Tables, Access DBMS, Office Automation, and Internet Productivity.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 6 / 12 Months</span>
+                        <button onclick="selectCourseInCalculator('DCA / Advanced MS Office')" class="text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
+                            Calculate Fee <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. KRISHNA DOCUMENTS (CITIZEN SERVICES) SECTION -->
+    <section id="documents" class="py-16 md:py-24 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-navy-900 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-3">
+                    Krishna Documents &bull; Rajpura
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                    Fast &amp; Reliable Citizen Documentation Services
+                </h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    One-stop center at Gagan Chowk for Punjab Government Certificates, Life Certificate (Jeevan Pramaan), Pensions, All-Type Insurance, and Digital Studio Services.
+                </p>
+            </div>
+
+            <!-- Symmetric 2x2 Grid of 4 Balanced Service Cards -->
+            <div class="grid md:grid-cols-2 gap-7">
+                <!-- Card 1: Punjab Certificates -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 hover:border-emerald-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-navy-900">Punjab Certificates</h3>
+                                <p class="text-xs text-slate-500 font-medium">Online Application, Verification &amp; Status Tracking</p>
+                            </div>
+                        </div>
+                        <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-medium text-slate-700">
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Punjab Residence</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Income Certificate</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> EWS Certificate</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Marriage Certificate</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> SC / BC / OBC Certificate</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Birth &amp; Death Certificates</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: Pensions & Life Certificate -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 hover:border-emerald-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-navy-900">Pensions &amp; Life Certificate</h3>
+                                <p class="text-xs text-slate-500 font-medium">Biometric Jeevan Pramaan &amp; Social Welfare Schemes</p>
+                            </div>
+                        </div>
+                        <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-medium text-slate-700">
+                            <li class="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-navy-900 font-bold p-2.5 rounded-lg">
+                                <i class="fa-solid fa-circle-check text-emerald-600 shrink-0"></i> Life Certificate (Jeevan Pramaan)
+                            </li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Old Age Pension</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Widow Pension</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Dependent Pension</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Destitute Pension</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Disability Pension</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3: Identity & Utility Services -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 hover:border-emerald-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-blue-50 text-navy-800 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-id-card"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-navy-900">Identity &amp; Utility Services</h3>
+                                <p class="text-xs text-slate-500 font-medium">Smart Cards, Registrations &amp; Instant Bill Payments</p>
+                            </div>
+                        </div>
+                        <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-medium text-slate-700">
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> PAN Card (New &amp; Update)</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Voter ID Card</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Aadhaar Print &amp; PVC Card</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> e-Shram &amp; Labour Card</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg sm:col-span-2"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Electricity &amp; Water Bills Payment</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 4: All-Type Insurance & Print Studio -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 hover:border-emerald-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-navy-900">All-Type Insurance &amp; Print Studio</h3>
+                                <p class="text-xs text-slate-500 font-medium">Instant Policy Issuance &amp; High-Speed Studio Output</p>
+                            </div>
+                        </div>
+                        <ul class="grid sm:grid-cols-2 gap-2.5 text-sm font-medium text-slate-700">
+                            <li class="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-navy-900 font-bold p-2.5 rounded-lg">
+                                <i class="fa-solid fa-circle-check text-emerald-600 shrink-0"></i> Life &amp; Health Insurance
+                            </li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Two-Wheeler &amp; Car Insurance</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Truck, Bus &amp; Commercial Vehicles</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> Instant Passport Photos</li>
+                            <li class="flex items-center gap-2 bg-slate-50 p-2.5 rounded-lg sm:col-span-2"><i class="fa-solid fa-circle-check text-emerald-500 shrink-0"></i> High-Speed Printing, Scanning &amp; Lamination</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE MANAGEMENT & STUDENT PORTAL TOOLS -->
+    <section id="portal-tools" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-3">
+                    Interactive Web Portal
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                    Smart Fee Calculator, Receipt Generator &amp; Student Records
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Designed for both students/visitors and institute staff to estimate course fees, generate official printable receipts, and manage student admissions seamlessly.
+                </p>
+            </div>
+
+            <!-- Interactive Tab Switcher -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8 bg-slate-100 p-2 rounded-2xl max-w-3xl mx-auto border border-slate-200">
+                <button onclick="switchPortalTab('calculator')" id="tab-btn-calculator"
+                        class="portal-tab-btn flex-1 min-w-[160px] py-3 px-4 rounded-xl font-bold text-sm transition flex items-center justify-center gap-2 bg-navy-900 text-white shadow-md">
+                    <i class="fa-solid fa-calculator text-emerald-400"></i> Course Fee Calculator
+                </button>
+                <button onclick="switchPortalTab('receipt')" id="tab-btn-receipt"
+                        class="portal-tab-btn flex-1 min-w-[160px] py-3 px-4 rounded-xl font-bold text-sm transition flex items-center justify-center gap-2 text-slate-700 hover:bg-white">
+                    <i class="fa-solid fa-receipt text-emerald-600"></i> Fee Receipt Generator
+                </button>
+                <button onclick="switchPortalTab('records')" id="tab-btn-records"
+                        class="portal-tab-btn flex-1 min-w-[160px] py-3 px-4 rounded-xl font-bold text-sm transition flex items-center justify-center gap-2 text-slate-700 hover:bg-white">
+                    <i class="fa-solid fa-users-gear text-emerald-600"></i> Student Dashboard
+                </button>
+            </div>
+
+            <!-- TAB 1: COURSE FEE CALCULATOR -->
+            <div id="tab-panel-calculator" class="portal-tab-panel bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm">
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Left Controls -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-navy-900">Calculate Your Course Fee</h3>
+                            <p class="text-sm text-slate-600 mt-1">Select one or more courses and choose your preferred duration to view instant fee breakdown.</p>
+                        </div>
+
+                        <!-- Course Selection Checkboxes -->
+                        <div>
+                            <label class="block text-sm font-bold text-navy-900 mb-3">1. Select Course(s):</label>
+                            <div class="grid sm:grid-cols-2 gap-3" id="calc-courses-list">
+                                <!-- Populated via JS for clean state sync -->
+                            </div>
+                        </div>
+
+                        <!-- Duration Selector -->
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-duration" class="block text-sm font-bold text-navy-900 mb-2">2. Select Duration (Months):</label>
+                                <select id="calc-duration" onchange="calculateFees()" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm font-semibold text-navy-900 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                                    <option value="1">1 Month (Crash / Monthly)</option>
+                                    <option value="2">2 Months</option>
+                                    <option value="3" selected>3 Months (Standard Certificate)</option>
+                                    <option value="6">6 Months (Diploma Track)</option>
+                                    <option value="12">12 Months (Advanced Diploma)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-payment-mode" class="block text-sm font-bold text-navy-900 mb-2">3. Payment Plan:</label>
+                                <select id="calc-payment-mode" onchange="calculateFees()" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm font-semibold text-navy-900 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                                    <option value="monthly">Monthly Installments</option>
+                                    <option value="lumpsum">One-Time Full Fee (5% Discount)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Fee Summary Card -->
+                    <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl">
+                        <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+                            <span class="text-xs uppercase tracking-wider font-bold text-emerald-400">Fee Estimate Summary</span>
+                            <i class="fa-solid fa-indian-rupee-sign text-emerald-400"></i>
+                        </div>
+
+                        <div id="calc-selected-summary" class="py-4 space-y-2.5 text-sm border-b border-slate-800 min-h-[100px]">
+                            <!-- Dynamic breakdown -->
+                        </div>
+
+                        <div class="py-4 space-y-2 text-sm">
+                            <div class="flex justify-between text-slate-300">
+                                <span>Monthly Base Rate:</span>
+                                <span id="calc-monthly-rate" class="font-bold text-white">₹1,200</span>
+                            </div>
+                            <div class="flex justify-between text-slate-300">
+                                <span>Duration:</span>
+                                <span id="calc-duration-label" class="font-semibold text-white">3 Months</span>
+                            </div>
+                            <div id="calc-discount-row" class="hidden justify-between text-emerald-400">
+                                <span>One-Time Payment Discount (5%):</span>
+                                <span id="calc-discount-amount" class="font-bold">- ₹0</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-white/10 rounded-xl p-4 mt-2 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-300 block">Total Estimated Fee</span>
+                                <span id="calc-total-fee" class="font-heading text-3xl font-extrabold text-emerald-400">₹3,600</span>
+                            </div>
+                            <button onclick="transferEstimateToReceipt()" class="bg-emerald-500 hover:bg-emerald-600 text-navy-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shadow">
+                                Generate Receipt <i class="fa-solid fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: FEE RECEIPT / INVOICE GENERATOR -->
+            <div id="tab-panel-receipt" class="portal-tab-panel hidden bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm">
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Left Input Form -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-navy-900">Fee &amp; Service Receipt Generator</h3>
+                            <p class="text-sm text-slate-600 mt-1">Fill in details below to preview and print/save an official PDF receipt.</p>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Receipt For Wing</label>
+                            <select id="rec-wing" onchange="updateReceiptPreview()" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-navy-900">
+                                <option value="Welcome Institute of Computer Education">Welcome Institute of Computer Education</option>
+                                <option value="Krishna Documents">Krishna Documents (Citizen Services)</option>
+                            </select>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Student / Client Name *</label>
+                                <input type="text" id="rec-name" oninput="updateReceiptPreview()" placeholder="e.g. Gurpreet Singh"
+                                       class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Mobile Number *</label>
+                                <input type="tel" id="rec-mobile" oninput="updateReceiptPreview()" placeholder="e.g. 9876543210"
+                                       class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Course / Document Service *</label>
+                            <input type="text" id="rec-service" oninput="updateReceiptPreview()" value="Computer Basic (1 Month Fee)"
+                                   list="rec-service-suggestions"
+                                   class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500">
+                            <datalist id="rec-service-suggestions">
+                                <option value="Computer Basic (1 Month Fee)">
+                                <option value="DTP (Desktop Publishing)">
+                                <option value="Tally Prime with GST">
+                                <option value="Canva Graphic Design">
+                                <option value="Digital Marketing">
+                                <option value="Typing & Punjabi Stenography">
+                                <option value="DCA / Advanced MS Office">
+                                <option value="Life Certificate (Jeevan Pramaan)">
+                                <option value="Punjab Residence / Income / EWS Certificate">
+                                <option value="SC / BC / OBC Certificate">
+                                <option value="Marriage / Birth / Death Certificate">
+                                <option value="Old Age / Widow / Dependent / Destitute / Disability Pension">
+                                <option value="Insurance (Life / Health / Two-Wheeler / Car / Truck / Bus)">
+                                <option value="PAN Card / Voter ID / Aadhaar Print & PVC Card / e-Shram / Labour Card">
+                                <option value="Electricity & Water Bills / Instant Passport Photos / Printing & Lamination">
+                            </datalist>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Amount Paid (₹) *</label>
+                                <input type="number" id="rec-amount" oninput="updateReceiptPreview()" value="1200" min="0"
+                                       class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-bold text-emerald-700 focus:ring-2 focus:ring-emerald-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Payment Mode</label>
+                                <select id="rec-mode" onchange="updateReceiptPreview()" class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-navy-900">
+                                    <option value="Cash">Cash</option>
+                                    <option value="UPI / GPay / PhonePe">UPI / GPay / PhonePe</option>
+                                    <option value="Bank Transfer">Bank Transfer</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Remarks / Batch Time (Optional)</label>
+                            <input type="text" id="rec-remarks" oninput="updateReceiptPreview()" placeholder="e.g. Morning Batch 10:00 AM / Paid in Full"
+                                   class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500">
+                        </div>
+
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <button onclick="printReceipt()" class="flex-1 bg-navy-900 hover:bg-navy-800 text-white font-bold py-3 px-5 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-print text-emerald-400"></i> Print / Save as PDF
+                            </button>
+                            <button onclick="regenerateReceiptNumber()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold py-3 px-4 rounded-xl transition text-sm" title="Generate New Receipt ID">
+                                <i class="fa-solid fa-rotate"></i> New ID
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Live Printable Receipt Preview -->
+                    <div class="lg:col-span-7">
+                        <div id="printable-receipt-area" class="bg-white border-2 border-navy-900 rounded-2xl p-6 sm:p-8 shadow-lg">
+                            <!-- Receipt Header -->
+                            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b-2 border-slate-200 pb-5 gap-4">
+                                <div>
+                                    <span class="text-[11px] font-extrabold uppercase tracking-widest text-emerald-600 block">Official Payment Receipt</span>
+                                    <h4 id="prev-rec-wing" class="font-heading text-xl sm:text-2xl font-extrabold text-navy-900 mt-0.5">
+                                        Welcome Institute of Computer Education
+                                    </h4>
+                                    <p class="text-xs text-slate-600 mt-1">
+                                        1st Floor, Gagan Chowk, Rajpura Bye Pass, Rajpura, Punjab
+                                    </p>
+                                    <p class="text-xs text-slate-600">
+                                        Ph: 9888720287, 7009301519 &bull; Email: welcomeinstitute816@gmail.com
+                                    </p>
+                                </div>
+                                <div class="sm:text-right bg-slate-50 px-3.5 py-2 rounded-xl border border-slate-200 shrink-0">
+                                    <div class="text-xs text-slate-500 font-semibold">Receipt No: <span id="prev-rec-no" class="text-navy-900 font-bold">WI-2026-104</span></div>
+                                    <div class="text-xs text-slate-500 font-semibold mt-0.5">Date: <span id="prev-rec-date" class="text-navy-900 font-bold"></span></div>
+                                </div>
+                            </div>
+
+                            <!-- Recipient Details -->
+                            <div class="grid sm:grid-cols-2 gap-4 py-5 border-b border-slate-200 text-sm">
+                                <div>
+                                    <span class="text-xs text-slate-500 uppercase font-bold block">Received With Thanks From:</span>
+                                    <span id="prev-rec-name" class="text-base font-bold text-navy-900 mt-0.5 block">Student / Client Name</span>
+                                </div>
+                                <div class="sm:text-right">
+                                    <span class="text-xs text-slate-500 uppercase font-bold block">Contact Number:</span>
+                                    <span id="prev-rec-mobile" class="text-base font-semibold text-slate-800 mt-0.5 block">+91 XXXXXXXXXX</span>
+                                </div>
+                            </div>
+
+                            <!-- Line Item Table -->
+                            <div class="py-5">
+                                <table class="w-full text-left border-collapse">
+                                    <thead>
+                                        <tr class="border-b border-slate-300 text-xs uppercase text-slate-500">
+                                            <th class="py-2">Description (Course / Service)</th>
+                                            <th class="py-2">Mode</th>
+                                            <th class="py-2 text-right">Amount (₹)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-sm">
+                                        <tr class="border-b border-slate-100">
+                                            <td class="py-3.5 font-bold text-navy-900" id="prev-rec-service">Computer Basic (1 Month Fee)</td>
+                                            <td class="py-3.5 text-slate-600" id="prev-rec-mode">Cash</td>
+                                            <td class="py-3.5 text-right font-extrabold text-navy-900 text-base" id="prev-rec-amount">₹1,200.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p class="text-xs text-slate-500 mt-3 italic" id="prev-rec-remarks">Remarks: Standard Fee Payment</p>
+                            </div>
+
+                            <!-- Total & Signatory Footer -->
+                            <div class="bg-slate-50 rounded-xl p-4 flex flex-col sm:flex-row justify-between items-center gap-4 border border-slate-200">
+                                <div>
+                                    <span class="text-xs font-bold uppercase text-slate-500 block">Total Paid Amount</span>
+                                    <span id="prev-rec-total" class="font-heading text-2xl font-extrabold text-emerald-700">₹1,200.00</span>
+                                </div>
+                                <div class="text-center sm:text-right">
+                                    <div class="h-8 border-b border-dashed border-slate-400 w-44 mb-1"></div>
+                                    <span class="text-xs font-bold text-navy-900">Authorized Signatory</span>
+                                    <span class="text-[10px] text-slate-500 block">Welcome Institute of Computer Education &amp; Krishna Documents</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: STUDENT RECORD DASHBOARD -->
+            <div id="tab-panel-records" class="portal-tab-panel hidden bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                    <div>
+                        <h3 class="font-heading text-2xl font-bold text-navy-900">Student Admission &amp; Batch Dashboard</h3>
+                        <p class="text-sm text-slate-600">Manage student records, batch timings, and fee statuses (automatically saved in your browser).</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-2 rounded-xl" id="dash-total-count">Total Students: 0</span>
+                        <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-2 rounded-xl" id="dash-pending-count">Fee Pending: 0</span>
+                    </div>
+                </div>
+
+                <!-- Add New Student Form -->
+                <form id="student-record-form" onsubmit="addStudentRecord(event)" class="bg-white p-5 rounded-2xl border border-slate-200 mb-6 grid sm:grid-cols-2 lg:grid-cols-6 gap-3 items-end">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Student Name *</label>
+                        <input type="text" id="stu-name" required placeholder="Full Name" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Mobile *</label>
+                        <input type="tel" id="stu-mobile" required placeholder="10-digit No." class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Course</label>
+                        <select id="stu-course" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm font-medium">
+                            <option value="Computer Basic">Computer Basic</option>
+                            <option value="DTP (Desktop Publishing)">DTP</option>
+                            <option value="Tally Prime with GST">Tally Prime + GST</option>
+                            <option value="Canva Graphic Design">Canva Design</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="Typing & Punjabi Stenography">Typing / Steno</option>
+                            <option value="DCA / Advanced MS Office">DCA / Adv. MS Office</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Batch Timing</label>
+                        <select id="stu-batch" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm font-medium">
+                            <option value="09:30 AM - 10:30 AM">09:30 AM - 10:30 AM</option>
+                            <option value="11:00 AM - 12:00 PM">11:00 AM - 12:00 PM</option>
+                            <option value="02:00 PM - 03:00 PM">02:00 PM - 03:00 PM</option>
+                            <option value="04:00 PM - 05:00 PM">04:00 PM - 05:00 PM</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Fee Status</label>
+                        <select id="stu-status" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-sm font-medium">
+                            <option value="Paid">Paid</option>
+                            <option value="Pending">Pending</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-4 rounded-xl text-sm transition shadow-sm">
+                        <i class="fa-solid fa-user-plus mr-1"></i> Add Student
+                    </button>
+                </form>
+
+                <!-- Search & Filter Bar -->
+                <div class="flex flex-col sm:flex-row gap-3 mb-4">
+                    <div class="relative flex-1">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-sm"></i>
+                        <input type="text" id="stu-search" oninput="renderStudentTable()" placeholder="Search by student name, mobile, or course..."
+                               class="w-full bg-white border border-slate-300 rounded-xl pl-10 pr-4 py-2 text-sm focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <select id="stu-filter-status" onchange="renderStudentTable()" class="bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-semibold text-slate-700">
+                        <option value="ALL">All Fee Statuses</option>
+                        <option value="Paid">Paid Only</option>
+                        <option value="Pending">Pending Only</option>
+                    </select>
+                </div>
+
+                <!-- Responsive Student Table -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[680px]">
+                        <thead>
+                            <tr class="bg-navy-900 text-white text-xs uppercase tracking-wider">
+                                <th class="py-3.5 px-4">Student Name</th>
+                                <th class="py-3.5 px-4">Mobile</th>
+                                <th class="py-3.5 px-4">Enrolled Course</th>
+                                <th class="py-3.5 px-4">Batch Timing</th>
+                                <th class="py-3.5 px-4">Fee Status</th>
+                                <th class="py-3.5 px-4 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="student-table-body" class="divide-y divide-slate-200 text-sm">
+                            <!-- Rendered via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. STUDENT GALLERY & CAMPUS SHOWCASE -->
+    <section id="gallery" class="py-16 md:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-navy-900 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-3">
+                    Campus &amp; Achievements
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                    Life at Welcome Institute of Computer Education &amp; Krishna Documents
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Modern computer workstations, dedicated typing practice labs, and proud moments of student certification in Rajpura.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Showcase Card 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 group">
+                    <div class="h-52 bg-gradient-to-br from-navy-900 to-navy-800 relative flex flex-col items-center justify-center p-6 text-center text-white overflow-hidden">
+                        <i class="fa-solid fa-computer text-5xl text-emerald-400 mb-3 group-hover:scale-110 transition-transform"></i>
+                        <span class="font-heading font-bold text-lg">Modern Practical Computer Lab</span>
+                        <span class="text-xs text-slate-300 mt-1">1:1 Student-to-PC Ratio with High-Speed Internet</span>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-600 mb-1">
+                            <span>PRACTICAL TRAINING</span>
+                            <span>GAGAN CHOWK CAMPUS</span>
+                        </div>
+                        <p class="text-sm text-slate-600">Hands-on daily lab sessions for MS Office, Tally Prime GST, DTP, and Digital Marketing.</p>
+                    </div>
+                </div>
+
+                <!-- Showcase Card 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 group">
+                    <div class="h-52 bg-gradient-to-br from-emerald-700 to-teal-800 relative flex flex-col items-center justify-center p-6 text-center text-white overflow-hidden">
+                        <i class="fa-solid fa-keyboard text-5xl text-amber-300 mb-3 group-hover:scale-110 transition-transform"></i>
+                        <span class="font-heading font-bold text-lg">Typing &amp; Stenography Lab</span>
+                        <span class="text-xs text-emerald-100 mt-1">English, Hindi &amp; Punjabi (Raavi / Asees)</span>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-600 mb-1">
+                            <span>SKILL EXCELLENCE</span>
+                            <span>GOVT. EXAM FOCUSED</span>
+                        </div>
+                        <p class="text-sm text-slate-600">Timed speed tests and shorthand dictation batches tailored for Punjab Govt. clerical aspirants.</p>
+                    </div>
+                </div>
+
+                <!-- Showcase Card 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 group">
+                    <div class="h-52 bg-gradient-to-br from-slate-800 to-navy-950 relative flex flex-col items-center justify-center p-6 text-center text-white overflow-hidden">
+                        <i class="fa-solid fa-certificate text-5xl text-emerald-400 mb-3 group-hover:scale-110 transition-transform"></i>
+                        <span class="font-heading font-bold text-lg">Certificate Distribution</span>
+                        <span class="text-xs text-slate-300 mt-1">Celebrating Student Milestones &amp; Placements</span>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-600 mb-1">
+                            <span>STUDENT SUCCESS</span>
+                            <span>VERIFIED CREDENTIALS</span>
+                        </div>
+                        <p class="text-sm text-slate-600">Hundreds of certified alumni successfully working in offices, banks, and businesses across Rajpura.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT, LOCATION MAP & INSTANT INQUIRY -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10">
+                <!-- Left Contact Details & Google Map -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-3">
+                            Visit Us Today
+                        </span>
+                        <h2 class="font-heading text-3xl font-extrabold text-navy-900">
+                            Location &amp; Contact Information
+                        </h2>
+                        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                            Conveniently located at Gagan Chowk on Rajpura Bye Pass. Walk in during working hours for free career counseling or instant document assistance.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">Institute &amp; Office Address</h3>
+                                <p class="text-slate-600 text-sm mt-0.5">1st Floor, Gagan Chowk, Rajpura Bye Pass, Rajpura, Punjab</p>
+                                <a href="https://maps.google.com/?q=Gagan+Chowk+Rajpura+Punjab" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-emerald-600 hover:underline mt-1">
+                                    Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                                <div class="w-10 h-10 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-navy-900 text-sm">Phone &amp; WhatsApp</h3>
+                                    <a href="tel:9888720287" class="block text-sm font-semibold text-slate-700 hover:text-emerald-600 mt-0.5">9888720287</a>
+                                    <a href="tel:7009301519" class="block text-sm font-semibold text-slate-700 hover:text-emerald-600">7009301519</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                                <div class="w-10 h-10 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="font-bold text-navy-900 text-sm">Email Address</h3>
+                                    <a href="mailto:welcomeinstitute816@gmail.com" class="block text-sm text-slate-700 hover:text-emerald-600 truncate mt-0.5">
+                                        welcomeinstitute816@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">Working Hours</h3>
+                                <p class="text-slate-600 text-sm mt-0.5">
+                                    <strong>Winter Hours:</strong> 9:30 AM – 5:30 PM &nbsp;|&nbsp; <strong>Summer Hours:</strong> 9:00 AM – 6:00 PM
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Google Maps Embed for Gagan Chowk, Rajpura -->
+                    <div class="rounded-2xl overflow-hidden border border-slate-300 shadow-sm h-64">
+                        <iframe
+                            title="Google Map - Gagan Chowk, Rajpura, Punjab"
+                            src="https://www.google.com/maps?q=Gagan+Chowk,+Rajpura,+Punjab&output=embed"
+                            width="100%"
+                            height="100%"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Right Instant Inquiry Form -->
+                <div class="lg:col-span-6">
+                    <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm">
+                        <h3 class="font-heading text-2xl font-bold text-navy-900">Send an Instant Inquiry</h3>
+                        <p class="text-sm text-slate-600 mt-1 mb-6">
+                            Choose whether you want to send your inquiry directly via <strong>WhatsApp</strong> (fastest response) or <strong>Email</strong>.
+                        </p>
+
+                        <form id="inquiry-form" class="space-y-4">
+                            <div>
+                                <label for="inq-name" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Your Full Name *</label>
+                                <input type="text" id="inq-name" required placeholder="Enter your name"
+                                       class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="inq-phone" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Mobile Number *</label>
+                                    <input type="tel" id="inq-phone" required placeholder="e.g. 9888720287"
+                                           class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                                </div>
+                                <div>
+                                    <label for="inq-category" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Interested In *</label>
+                                    <select id="inq-category" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm font-semibold text-navy-900 focus:ring-2 focus:ring-emerald-500">
+                                        <option value="Computer Basic (₹1,200/month)">Computer Basic (₹1,200/month)</option>
+                                        <option value="DTP (Desktop Publishing)">DTP (Desktop Publishing)</option>
+                                        <option value="Tally Prime with GST">Tally Prime with GST</option>
+                                        <option value="Canva Graphic Design">Canva Graphic Design</option>
+                                        <option value="Digital Marketing">Digital Marketing</option>
+                                        <option value="Typing & Punjabi Stenography">Typing &amp; Punjabi Stenography</option>
+                                        <option value="DCA / Advanced MS Office">DCA / Advanced MS Office</option>
+                                        <option value="Krishna Documents - Punjab Certificates (Residence/Income/EWS/Marriage/SC-BC-OBC/Birth & Death)">Krishna Documents - Punjab Certificates (Residence/Income/EWS/Marriage/SC-BC-OBC/Birth &amp; Death)</option>
+                                        <option value="Krishna Documents - Pensions & Life Certificate (Jeevan Pramaan/Old Age/Widow/Dependent/Destitute/Disability)">Krishna Documents - Pensions &amp; Life Certificate (Jeevan Pramaan/Old Age/Widow/Dependent/Destitute/Disability)</option>
+                                        <option value="Krishna Documents - Identity & Utility Services (PAN/Voter ID/Aadhaar PVC/e-Shram/Labour Card/Bills)">Krishna Documents - Identity &amp; Utility Services (PAN/Voter ID/Aadhaar PVC/e-Shram/Labour Card/Bills)</option>
+                                        <option value="Krishna Documents - All-Type Insurance & Print Studio (Life/Health/2W/Car/Truck/Bus/Photos/Print/Lamination)">Krishna Documents - All-Type Insurance &amp; Print Studio (Life/Health/2W/Car/Truck/Bus/Photos/Print/Lamination)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="inq-message" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Message / Preferred Batch Timing</label>
+                                <textarea id="inq-message" rows="4" placeholder="Write your question, required document details, or preferred class timing..."
+                                          class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"></textarea>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-3 pt-2">
+                                <button type="button" onclick="submitInquiry('whatsapp')"
+                                        class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-5 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i> Send via WhatsApp
+                                </button>
+                                <button type="button" onclick="submitInquiry('email')"
+                                        class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3.5 px-5 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-envelope text-emerald-400"></i> Send via Email
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center gap-2.5 text-white mb-3">
+                        <i class="fa-solid fa-laptop-code text-emerald-400 text-2xl"></i>
+                        <span class="font-heading font-extrabold text-lg">Welcome Institute of Computer Education &amp; Krishna Documents</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Your trusted partner in Rajpura for practical computer education, government typing exam preparation, and reliable citizen documentation services.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#courses" class="hover:text-emerald-400 transition">Computer Courses (Welcome Institute of Computer Education)</a></li>
+                        <li><a href="#documents" class="hover:text-emerald-400 transition">Citizen Services (Krishna Documents)</a></li>
+                        <li><a href="#portal-tools" class="hover:text-emerald-400 transition">Fee Calculator &amp; Receipt Generator</a></li>
+                        <li><a href="#contact" class="hover:text-emerald-400 transition">Location &amp; Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Reach Us</h4>
+                    <p class="text-sm">1st Floor, Gagan Chowk, Rajpura Bye Pass, Rajpura, Punjab</p>
+                    <p class="text-sm mt-2">Phone: <a href="tel:9888720287" class="text-white hover:text-emerald-400">9888720287</a>, <a href="tel:7009301519" class="text-white hover:text-emerald-400">7009301519</a></p>
+                    <p class="text-sm mt-1">Email: <a href="mailto:welcomeinstitute816@gmail.com" class="text-white hover:text-emerald-400">welcomeinstitute816@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs gap-2">
+                <p>&copy; <span id="footer-year"></span> Welcome Institute of Computer Education &amp; Krishna Documents. All rights reserved.</p>
+                <p>Rajpura, Punjab</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/919888720287?text=Hello%20Welcome%20Institute%20of%20Computer%20Education%20%26%20Krishna%20Documents,%20I%20would%20like%20to%20inquire."
+       target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+       class="no-print fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-navy-950 font-extrabold px-4 py-3.5 rounded-full shadow-2xl shadow-emerald-900/40 transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline text-sm">WhatsApp Us</span>
+    </a>
+
+    <!-- CUSTOM TOAST NOTIFICATION BOX (Replaces alert()) -->
+    <div id="toast-box" class="no-print fixed top-24 right-5 z-50 hidden max-w-sm bg-navy-900 text-white px-5 py-3.5 rounded-xl shadow-2xl border border-emerald-500/40 flex items-center gap-3 text-sm font-medium transition-all">
+        <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toast-message">Action completed!</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // --- 1. COURSE CATALOG DATA ---
+        const COURSES_DATA = [
+            { id: 'basic', name: 'Computer Basic', monthlyFee: 1200, badge: '₹1,200/mo' },
+            { id: 'dtp', name: 'DTP (Desktop Publishing)', monthlyFee: 1500, badge: '₹1,500/mo' },
+            { id: 'tally', name: 'Tally Prime with GST', monthlyFee: 1500, badge: '₹1,500/mo' },
+            { id: 'canva', name: 'Canva Graphic Design', monthlyFee: 1400, badge: '₹1,400/mo' },
+            { id: 'digital', name: 'Digital Marketing', monthlyFee: 2000, badge: '₹2,000/mo' },
+            { id: 'typing', name: 'Typing & Punjabi Stenography', monthlyFee: 1000, badge: '₹1,000/mo' },
+            { id: 'dca', name: 'DCA / Advanced MS Office', monthlyFee: 1300, badge: '₹1,300/mo' }
+        ];
+
+        // --- 2. INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('footer-year').textContent = new Date().getFullYear();
+            initMobileMenu();
+            renderCalculatorCourses();
+            calculateFees();
+            initReceiptPreview();
+            initStudentDashboard();
+        });
+
+        // --- 3. CUSTOM TOAST NOTIFICATION ---
+        let toastTimeout;
+        function showToast(message, isError = false) {
+            const toast = document.getElementById('toast-box');
+            const msgEl = document.getElementById('toast-message');
+            const iconEl = document.getElementById('toast-icon');
+
+            msgEl.textContent = message;
+            iconEl.className = isError
+                ? 'fa-solid fa-circle-exclamation text-rose-400 text-lg'
+                : 'fa-solid fa-circle-check text-emerald-400 text-lg';
+
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        // --- 4. MOBILE NAVIGATION TOGGLE ---
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const links = document.querySelectorAll('.mobile-nav-link');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            links.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        }
+
+        // --- 5. PORTAL TABS SWITCHER ---
+        function switchPortalTab(tabName) {
+            const panels = document.querySelectorAll('.portal-tab-panel');
+            const buttons = document.querySelectorAll('.portal-tab-btn');
+
+            panels.forEach(panel => panel.classList.add('hidden'));
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white', 'shadow-md');
+                btn.classList.add('text-slate-700', 'hover:bg-white');
+            });
+
+            document.getElementById(`tab-panel-${tabName}`).classList.remove('hidden');
+            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+            activeBtn.classList.remove('text-slate-700', 'hover:bg-white');
+            activeBtn.classList.add('bg-navy-900', 'text-white', 'shadow-md');
+        }
+
+        // --- 6. COURSE FEE CALCULATOR LOGIC ---
+        function renderCalculatorCourses() {
+            const container = document.getElementById('calc-courses-list');
+            container.innerHTML = COURSES_DATA.map((course, idx) => `
+                <label class="flex items-center justify-between p-3.5 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-emerald-500 transition select-none">
+                    <div class="flex items-center gap-2.5">
+                        <input type="checkbox" value="${course.id}" onchange="calculateFees()" ${idx === 0 ? 'checked' : ''}
+                               class="calc-course-checkbox w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                        <span class="text-sm font-bold text-navy-900">${course.name}</span>
+                    </div>
+                    <span class="text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">${course.badge}</span>
+                </label>
+            `).join('');
+        }
+
+        function selectCourseInCalculator(courseName) {
+            switchPortalTab('calculator');
+            const checkboxes = document.querySelectorAll('.calc-course-checkbox');
+            checkboxes.forEach(cb => {
+                const course = COURSES_DATA.find(c => c.id === cb.value);
+                cb.checked = (course && course.name === courseName);
+            });
+            calculateFees();
+            document.getElementById('portal-tools').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function calculateFees() {
+            const checkboxes = document.querySelectorAll('.calc-course-checkbox:checked');
+            const duration = parseInt(document.getElementById('calc-duration').value, 10);
+            const paymentMode = document.getElementById('calc-payment-mode').value;
+
+            const selectedCourses = Array.from(checkboxes).map(cb => COURSES_DATA.find(c => c.id === cb.value));
+            const summaryContainer = document.getElementById('calc-selected-summary');
+
+            if (selectedCourses.length === 0) {
+                summaryContainer.innerHTML = `<p class="text-slate-400 italic">Please select at least one course to view fee estimate.</p>`;
+                document.getElementById('calc-monthly-rate').textContent = '₹0';
+                document.getElementById('calc-duration-label').textContent = `${duration} Month(s)`;
+                document.getElementById('calc-discount-row').classList.add('hidden');
+                document.getElementById('calc-total-fee').textContent = '₹0';
+                return;
+            }
+
+            let monthlySum = 0;
+            summaryContainer.innerHTML = selectedCourses.map(c => {
+                monthlySum += c.monthlyFee;
+                return `
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-200 font-medium">${c.name}</span>
+                        <span class="text-emerald-300 font-semibold">₹${c.monthlyFee.toLocaleString('en-IN')}/mo</span>
+                    </div>
+                `;
+            }).join('');
+
+            const grossTotal = monthlySum * duration;
+            let discount = 0;
+            const discountRow = document.getElementById('calc-discount-row');
+
+            if (paymentMode === 'lumpsum' && duration >= 2) {
+                discount = Math.round(grossTotal * 0.05);
+                discountRow.classList.remove('hidden');
+                discountRow.classList.add('flex');
+                document.getElementById('calc-discount-amount').textContent = `- ₹${discount.toLocaleString('en-IN')}`;
+            } else {
+                discountRow.classList.add('hidden');
+                discountRow.classList.remove('flex');
+            }
+
+            const finalTotal = grossTotal - discount;
+
+            document.getElementById('calc-monthly-rate').textContent = `₹${monthlySum.toLocaleString('en-IN')}`;
+            document.getElementById('calc-duration-label').textContent = `${duration} Month${duration > 1 ? 's' : ''}`;
+            document.getElementById('calc-total-fee').textContent = `₹${finalTotal.toLocaleString('en-IN')}`;
+        }
+
+        function transferEstimateToReceipt() {
+            const checkboxes = document.querySelectorAll('.calc-course-checkbox:checked');
+            if (checkboxes.length === 0) {
+                showToast('Please select at least one course first.', true);
+                return;
+            }
+            const duration = document.getElementById('calc-duration').value;
+            const totalText = document.getElementById('calc-total-fee').textContent.replace(/[₹,]/g, '');
+            const names = Array.from(checkboxes).map(cb => COURSES_DATA.find(c => c.id === cb.value).name).join(' + ');
+
+            document.getElementById('rec-wing').value = 'Welcome Institute of Computer Education';
+            document.getElementById('rec-service').value = `${names} (${duration} Month${duration > 1 ? 's' : ''})`;
+            document.getElementById('rec-amount').value = totalText;
+
+            updateReceiptPreview();
+            switchPortalTab('receipt');
+            showToast('Estimate transferred to Fee Receipt Generator!');
+        }
+
+        // --- 7. FEE RECEIPT / INVOICE GENERATOR ---
+        function initReceiptPreview() {
+            const today = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+            document.getElementById('prev-rec-date').textContent = today;
+            regenerateReceiptNumber();
+            updateReceiptPreview();
+        }
+
+        function regenerateReceiptNumber() {
+            const randomNum = Math.floor(100 + Math.random() * 900);
+            const year = new Date().getFullYear();
+            document.getElementById('prev-rec-no').textContent = `WI-${year}-${randomNum}`;
+        }
+
+        function updateReceiptPreview() {
+            const wing = document.getElementById('rec-wing').value;
+            const name = document.getElementById('rec-name').value.trim() || 'Student / Client Name';
+            const mobile = document.getElementById('rec-mobile').value.trim() || '+91 XXXXXXXXXX';
+            const service = document.getElementById('rec-service').value.trim() || 'Course / Document Service';
+            const amountVal = parseFloat(document.getElementById('rec-amount').value) || 0;
+            const mode = document.getElementById('rec-mode').value;
+            const remarks = document.getElementById('rec-remarks').value.trim();
+
+            const formattedAmount = `₹${amountVal.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+            document.getElementById('prev-rec-wing').textContent = wing;
+            document.getElementById('prev-rec-name').textContent = name;
+            document.getElementById('prev-rec-mobile').textContent = mobile;
+            document.getElementById('prev-rec-service').textContent = service;
+            document.getElementById('prev-rec-mode').textContent = mode;
+            document.getElementById('prev-rec-amount').textContent = formattedAmount;
+            document.getElementById('prev-rec-total').textContent = formattedAmount;
+            document.getElementById('prev-rec-remarks').textContent = remarks ? `Remarks: ${remarks}` : 'Remarks: Thank you for choosing us!';
+        }
+
+        function printReceipt() {
+            updateReceiptPreview();
+            window.print();
+        }
+
+        // --- 8. STUDENT RECORD DASHBOARD (LOCAL STORAGE) ---
+        const STORAGE_KEY = 'welcome_institute_students_v1';
+        const DEFAULT_STUDENTS = [
+            { id: 1, name: 'Simranjeet Kaur', mobile: '9876541201', course: 'Computer Basic', batch: '09:30 AM - 10:30 AM', status: 'Paid' },
+            { id: 2, name: 'Harmanpreet Singh', mobile: '9814233490', course: 'Tally Prime with GST', batch: '11:00 AM - 12:00 PM', status: 'Paid' },
+            { id: 3, name: 'Manpreet Sharma', mobile: '7009112233', course: 'Typing & Stenography', batch: '04:00 PM - 05:00 PM', status: 'Pending' }
+        ];
+
+        function getStudents() {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(DEFAULT_STUDENTS));
+                return DEFAULT_STUDENTS;
+            }
+            try {
+                return JSON.parse(raw);
+            } catch (e) {
+                return DEFAULT_STUDENTS;
+            }
+        }
+
+        function saveStudents(list) {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+            renderStudentTable();
+        }
+
+        function initStudentDashboard() {
+            renderStudentTable();
+        }
+
+        function addStudentRecord(event) {
+            event.preventDefault();
+            const name = document.getElementById('stu-name').value.trim();
+            const mobile = document.getElementById('stu-mobile').value.trim();
+            const course = document.getElementById('stu-course').value;
+            const batch = document.getElementById('stu-batch').value;
+            const status = document.getElementById('stu-status').value;
+
+            if (!name || !mobile) {
+                showToast('Please enter student name and mobile number.', true);
+                return;
+            }
+
+            const students = getStudents();
+            students.unshift({
+                id: Date.now(),
+                name,
+                mobile,
+                course,
+                batch,
+                status
+            });
+
+            saveStudents(students);
+            document.getElementById('student-record-form').reset();
+            showToast(`Added ${name} to student records!`);
+        }
+
+        function toggleStudentFeeStatus(id) {
+            const students = getStudents().map(s => {
+                if (s.id === id) {
+                    return { ...s, status: s.status === 'Paid' ? 'Pending' : 'Paid' };
+                }
+                return s;
+            });
+            saveStudents(students);
+            showToast('Updated student fee status.');
+        }
+
+        function deleteStudentRecord(id) {
+            const students = getStudents().filter(s => s.id !== id);
+            saveStudents(students);
+            showToast('Student record removed.');
+        }
+
+        function createReceiptForStudent(name, mobile, course) {
+            document.getElementById('rec-wing').value = 'Welcome Institute of Computer Education';
+            document.getElementById('rec-name').value = name;
+            document.getElementById('rec-mobile').value = mobile;
+            document.getElementById('rec-service').value = `${course} (Monthly Fee)`;
+            updateReceiptPreview();
+            switchPortalTab('receipt');
+            showToast(`Loaded ${name} into Receipt Generator.`);
+        }
+
+        function renderStudentTable() {
+            const allStudents = getStudents();
+            const searchQuery = document.getElementById('stu-search').value.toLowerCase().trim();
+            const statusFilter = document.getElementById('stu-filter-status').value;
+
+            // Update Top Badges
+            document.getElementById('dash-total-count').textContent = `Total Students: ${allStudents.length}`;
+            const pendingCount = allStudents.filter(s => s.status === 'Pending').length;
+            document.getElementById('dash-pending-count').textContent = `Fee Pending: ${pendingCount}`;
+
+            const filtered = allStudents.filter(s => {
+                const matchesSearch = s.name.toLowerCase().includes(searchQuery) ||
+                                      s.mobile.includes(searchQuery) ||
+                                      s.course.toLowerCase().includes(searchQuery);
+                const matchesStatus = (statusFilter === 'ALL') || (s.status === statusFilter);
+                return matchesSearch && matchesStatus;
+            });
+
+            const tbody = document.getElementById('student-table-body');
+            if (filtered.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="6" class="py-8 text-center text-slate-500">
+                            No matching student records found. Add a new student above!
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map(s => {
+                const badgeClass = s.status === 'Paid'
+                    ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+                    : 'bg-amber-100 text-amber-800 border-amber-200';
+                return `
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="py-3.5 px-4 font-bold text-navy-900">${escapeHTML(s.name)}</td>
+                        <td class="py-3.5 px-4 text-slate-600">${escapeHTML(s.mobile)}</td>
+                        <td class="py-3.5 px-4 font-medium text-slate-800">${escapeHTML(s.course)}</td>
+                        <td class="py-3.5 px-4 text-xs font-semibold text-slate-600">${escapeHTML(s.batch)}</td>
+                        <td class="py-3.5 px-4">
+                            <button onclick="toggleStudentFeeStatus(${s.id})" title="Click to toggle status"
+                                    class="px-3 py-1 rounded-full text-xs font-bold border ${badgeClass} hover:opacity-80 transition">
+                                ${s.status}
+                            </button>
+                        </td>
+                        <td class="py-3.5 px-4 text-right space-x-2">
+                            <button onclick="createReceiptForStudent('${escapeHTML(s.name)}', '${escapeHTML(s.mobile)}', '${escapeHTML(s.course)}')"
+                                    class="text-xs font-bold text-navy-900 bg-slate-200 hover:bg-slate-300 px-2.5 py-1.5 rounded-lg transition" title="Generate Receipt">
+                                <i class="fa-solid fa-receipt"></i> Receipt
+                            </button>
+                            <button onclick="deleteStudentRecord(${s.id})"
+                                    class="text-xs font-bold text-rose-600 hover:bg-rose-50 px-2.5 py-1.5 rounded-lg transition" title="Delete Record">
+                                <i class="fa-solid fa-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        // --- 9. CONTACT INQUIRY FORM (WHATSAPP / EMAIL) ---
+        function submitInquiry(channel) {
+            const name = document.getElementById('inq-name').value.trim();
+            const phone = document.getElementById('inq-phone').value.trim();
+            const category = document.getElementById('inq-category').value;
+            const message = document.getElementById('inq-message').value.trim();
+
+            if (!name || !phone) {
+                showToast('Please enter your Name and Mobile Number first.', true);
+                return;
+            }
+
+            const textBody = `Hello Welcome Institute of Computer Education & Krishna Documents,\n\n` +
+                             `Name: ${name}\n` +
+                             `Mobile: ${phone}\n` +
+                             `Interested In: ${category}\n` +
+                             (message ? `Details: ${message}\n` : '') +
+                             `\nSent from Rajpura Web Portal`;
+
+            if (channel === 'whatsapp') {
+                const waUrl = `https://wa.me/919888720287?text=${encodeURIComponent(textBody)}`;
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
+                showToast('Opening WhatsApp with your inquiry...');
+            } else {
+                const subject = encodeURIComponent(`New Inquiry: ${category} - ${name}`);
+                const mailtoUrl = `mailto:welcomeinstitute816@gmail.com?subject=${subject}&body=${encodeURIComponent(textBody)}`;
+                window.location.href = mailtoUrl;
+                showToast('Opening your email app...');
+            }
+        }
+    </script>
+</body>
+</html>
